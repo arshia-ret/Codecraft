@@ -2,7 +2,7 @@
 
 A full-stack web app that generates multiple-choice coding challenges with an LLM. Pick a difficulty, answer the question, and get instant feedback with an explanation. Every challenge is saved to your personal history.
 
-**Live demo:** _add your link here_
+
 
 ## Features
 - **AI-generated challenges** at easy, medium and hard levels, using an LLM through the Groq API
