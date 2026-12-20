@@ -1,4 +1,4 @@
-# ⚡ CodeCraft: AI Coding Challenge Generator
+#  CodeCraft: AI Coding Challenge Generator
 
 A full-stack web app that generates multiple-choice coding challenges with an LLM. Pick a difficulty, answer the question, and get instant feedback with an explanation. Every challenge is saved to your personal history.
 
